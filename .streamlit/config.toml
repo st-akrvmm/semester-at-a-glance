@@ -1,0 +1,9 @@
+@"
+[theme]
+base = "light"
+primaryColor = "#D61230"
+backgroundColor = "#F6F6F6"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#2C2C2C"
+font = "sans serif"
+"@ | Set-Content .streamlit\config.toml

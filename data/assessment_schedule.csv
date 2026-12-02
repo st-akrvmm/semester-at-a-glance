@@ -1,0 +1,46 @@
+course_id,assessment_id,assessment_name,category,weight_pct,due_date,status
+MATH1101,A1,Assignment 1,Assignment,5,2026-10-01,graded
+MATH1101,Q1,Quiz 1,Quiz,10,2026-10-08,graded
+MATH1101,A2,Assignment 2,Assignment,5,2026-10-15,graded
+MATH1101,MID,Midterm Exam,Midterm,20,2026-10-22,graded
+MATH1101,A3,Assignment 3,Assignment,5,2026-11-12,pending
+MATH1101,Q2,Quiz 2,Quiz,10,2026-11-19,pending
+MATH1101,Q3,Quiz 3,Quiz,10,2026-11-26,pending
+MATH1101,FIN,Final Exam,Final,30,2026-12-24,pending
+MATH1101,PART,Participation,Participation,5,,ongoing
+MATH1120,A1,Assignment 1,Assignment,5,2026-09-29,graded
+MATH1120,Q1,Quiz 1,Quiz,10,2026-10-06,graded
+MATH1120,A2,Assignment 2,Assignment,5,2026-10-13,graded
+MATH1120,MID,Midterm Exam,Midterm,20,2026-10-20,graded
+MATH1120,A3,Assignment 3,Assignment,5,2026-11-10,pending
+MATH1120,Q2,Quiz 2,Quiz,10,2026-11-17,pending
+MATH1120,Q3,Quiz 3,Quiz,10,2026-11-24,pending
+MATH1120,FIN,Final Exam,Final,30,2026-12-22,pending
+MATH1120,PART,Participation,Participation,5,,ongoing
+MATH1130,A1,Assignment 1,Assignment,5,2026-09-27,graded
+MATH1130,Q1,Quiz 1,Quiz,10,2026-10-04,graded
+MATH1130,A2,Assignment 2,Assignment,5,2026-10-11,graded
+MATH1130,MID,Midterm Exam,Midterm,20,2026-10-18,graded
+MATH1130,A3,Assignment 3,Assignment,5,2026-11-08,pending
+MATH1130,Q2,Quiz 2,Quiz,10,2026-11-15,pending
+MATH1130,Q3,Quiz 3,Quiz,10,2026-11-22,pending
+MATH1130,FIN,Final Exam,Final,30,2026-12-20,pending
+MATH1130,PART,Participation,Participation,5,,ongoing
+MATH1140,A1,Assignment 1,Assignment,5,2026-09-30,graded
+MATH1140,Q1,Quiz 1,Quiz,10,2026-10-07,graded
+MATH1140,A2,Assignment 2,Assignment,5,2026-10-14,graded
+MATH1140,MID,Midterm Exam,Midterm,20,2026-10-21,graded
+MATH1140,A3,Assignment 3,Assignment,5,2026-11-11,pending
+MATH1140,Q2,Quiz 2,Quiz,10,2026-11-18,pending
+MATH1140,Q3,Quiz 3,Quiz,10,2026-11-25,pending
+MATH1140,FIN,Final Exam,Final,30,2026-12-23,pending
+MATH1140,PART,Participation,Participation,5,,ongoing
+MATH1150,A1,Assignment 1,Assignment,5,2026-09-28,graded
+MATH1150,Q1,Quiz 1,Quiz,10,2026-10-05,graded
+MATH1150,A2,Assignment 2,Assignment,5,2026-10-12,graded
+MATH1150,MID,Midterm Exam,Midterm,20,2026-10-19,graded
+MATH1150,A3,Assignment 3,Assignment,5,2026-11-09,pending
+MATH1150,Q2,Quiz 2,Quiz,10,2026-11-16,pending
+MATH1150,Q3,Quiz 3,Quiz,10,2026-11-23,pending
+MATH1150,FIN,Final Exam,Final,30,2026-12-21,pending
+MATH1150,PART,Participation,Participation,5,,ongoing
